@@ -10,6 +10,11 @@
 - 分享从想法到产品的实践过程。
 - 探索一个人如何完成产品设计、开发和推广。
 
+## 从这里开始 · Start here
+
+- **Windows 换机前，先备份 Codex 工作资料。** [Codex Backup](https://github.com/yangjing6213-dev/Codex-Backup) 有本地备份和离线恢复说明，不迁移账号登录状态。 · [English guide](https://github.com/yangjing6213-dev/Codex-Backup/blob/main/README.en.md)
+- **手上已有一段短剧，想把表演和分镜写具体。** [AI 短剧质变 Skill 文字示例](https://github.com/yangjing6213-dev/ai-drama-quality-leap#example) 展示如何拆成表演与镜头提示词，不用先生成视频。 · [English guide](https://github.com/yangjing6213-dev/ai-drama-quality-leap/blob/main/README.en.md)
+
 ## 找到我
 
 - 官网：[恩禾 ENHE AI](https://www.enhe-tech.com.cn/)
